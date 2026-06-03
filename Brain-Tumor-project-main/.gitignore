@@ -1,0 +1,14 @@
+# Ne jamais committer les images brutes ou prétraitées
+*.jpg
+*.jpeg
+*.png
+*.npy
+*.pth
+processed/
+raw/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+# ============================================================
+# requirements.txt — Brain Tumor Classifier
+# ============================================================
+
+# Backend — FastAPI
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9    # requis pour UploadFile (multipart/form-data)
+pydantic>=2.7.0
+
+# Frontend — Streamlit
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Traitement d'images & ML
+pillow>=10.3.0
+numpy>=1.26.0
+requests>=2.32.0
+
+# Pour l'intégration future du modèle (décommenter selon framework)
+# torch>=2.3.0
+# torchvision>=0.18.0
+# tensorflow>=2.16.0
